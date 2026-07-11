@@ -124,4 +124,4 @@ Each device folder follows the standard PlatformIO layout (`src/`, `include/`, `
 
 ## License
 
-No license file is currently included. Add one if you intend to share or reuse this project publicly.
+MIT — see [LICENSE](LICENSE).
