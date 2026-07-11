@@ -1,4 +1,5 @@
 # 🚨 Emergency Vehicle Priority System
+![Uploading Gemini_Generated_Image_ral1ovral1ovral1.png…]()
 
 An Arduino-based system that gives emergency vehicles (ambulance, police, or fire truck) automatic priority at road intersections. When a vehicle arms its emergency broadcast, connected intersections switch their traffic lights in its favor, a servo barrier opens to clear the lane, and a countdown display shows how long priority will last. A separate, standalone rover demonstrates basic ultrasonic obstacle avoidance and is not part of the networked system.
 
